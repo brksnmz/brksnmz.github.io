@@ -8,7 +8,7 @@ permalink: /research/
 
 - "Cousin-marriage associations with intimate-partner violence are not generalizable and do not identify kin protection." *PNAS*, 2026
 
-[doi](https://doi.org/10.1073/pnas.2633129123){: .button}{:target="_blank"} [data & code](https://github.com/brksnmz/cousin-marriage_IPV){: .button}{:target="_blank"}
+  [doi](https://doi.org/10.1073/pnas.2633129123){: .button}{:target="_blank"} [data & code](https://github.com/brksnmz/cousin-marriage_IPV){: .button}{:target="_blank"}
 
 - "Perceived Threat Drives Support for Coercive Border Enforcement against Unauthorized Crossings" *Migration Studies*, 2026, with Victoria Donnaloja and Sergio Lo Iacono.
 
