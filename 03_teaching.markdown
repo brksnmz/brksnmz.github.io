@@ -23,7 +23,7 @@ current:
     code: SOCS0105
     level: Undergraduate
     institution: University College London
-    years: 2023–present
+    years: 2027–present
     illustration: networks
     resources:
       - label: UCL reading list
