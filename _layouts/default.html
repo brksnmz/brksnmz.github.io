@@ -1,45 +1,41 @@
-<!DOCTYPE html>
-<html lang="{{ page.lang | default: site.langs[0] | default: "en" }}">
-
-  {% include head.html %}
-
-  <!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet"> -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-163872740-2"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'UA-163872740-2');
-  </script>
-
-  <script>
-    document.addEventListener("DOMContentLoaded", function(event) {
-      document.querySelector('.site-nav').setAttribute('onclick', '()=>{}');
-    });
-  </script>
-
-  <body id="top">
-
-    {% include header.html %}
-
-    {% if page.layout == "post" %}
-    <main class="post-content" aria-label="Content">
-    {% else %}
-    <main class="page-content" aria-label="Content">
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url != '/' %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/images/portrait.png' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/newsreader.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/dm-sans.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+  <noscript><style>.landscape { display: none; }</style></noscript>
+  {% if page.layout == 'research' %}
+    <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  {% endif %}
+  {% if jekyll.environment == 'production' %}
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-163872740-2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function gtag(){dataLayer.push(arguments)}
+      gtag('js', new Date())
+      gtag('config', 'UA-163872740-2')
+    </script>
+  {% endif %}
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="wrapper">
+    {% include nav_menu.html %}
+    {% if page.layout == 'about' or page.menu == 'main' %}
+      {% include masthead.html %}
     {% endif %}
-      <div class="wrapper">
-        {{ content }}
-      </div>
+    <main id="main" tabindex="-1">
+      {{ content }}
     </main>
-
     {% include footer.html %}
-
-  </body>
-
+  </div>
+</body>
 </html>

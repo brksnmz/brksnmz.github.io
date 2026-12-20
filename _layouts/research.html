@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<h1 class="visually-hidden">{{ page.title }}</h1>
+<section aria-labelledby="publications">
+  <div class="section-heading">
+    <h2 id="publications">Publications</h2>
+    <a href="#work-in-progress">Work in progress <span aria-hidden="true">↓</span></a>
+  </div>
+  {% assign years = site.data.publications | group_by: 'year' | sort: 'name' | reverse %}
+  {% for year in years %}
+    {% include publication-year.html year=year latest=forloop.first %}
+  {% endfor %}
+</section>
+<div class="prose research-other">
+  {{ content }}
+</div>

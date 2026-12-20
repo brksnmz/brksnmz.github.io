@@ -4,4 +4,4 @@ title: CV
 permalink: /cv/
 ---
 
-<a href="brksnmz.github.io/assets/BS_CV2025.pdf" target="_blank">PDF</a>
+<a href="{{ site.cv | relative_url }}" target="_blank" rel="noopener">Download my CV (PDF)</a>

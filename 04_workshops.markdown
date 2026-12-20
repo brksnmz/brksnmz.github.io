@@ -5,43 +5,12 @@ menu: main
 permalink: /workshops/
 ---
 
-## 4th Experimental Sociology Workshop (11-12 September 2024)
+## [Sociological Science Accelerator](https://experimentalsociology.github.io/index.html)
 
-The growing interest in causal explanations and social mechanisms through well-constructed sociological theories has motivated many researchers to turn to experimental research design. We hope that this online workshop will provide early career sociologists, as well as senior scholars, with a platform to discuss their new experimental research ideas and help build a network of experimental sociologists.
+I co-founded the Sociological Science Accelerator (SSA) with Ozan Aksoy and Sergio Lo Iacono. We bring together sociologists across institutions to design and run experiments in multiple settings. Members choose research questions together, agree on a common protocol and share their materials, code and results.
 
-During the workshop, there will be a dedicated discussant for each extended abstract in addition to an open floor discussion and an opportunity to respond to the comments by the presenting author. We encourage contributions from early career researchers, but more senior scholars are welcome to submit too.
+Our [inaugural project](https://experimentalsociology.github.io/inaugural-project/index.html) examines how dishonesty spreads and how it affects trust and peer punishment.
 
-The workshop hosts a keynote speech to be delivered by Bianca Manago (Vanderbilt University). The event will take place fully online and without registration fee.
+The [Experimental Sociology Workshop](https://experimentalsociology.github.io/esw/index.html) gives researchers a place to discuss experimental designs and get feedback on their pre-registration plans.
 
-Organisers: Burak Sonmez (University College London), Ozan Aksoy (University College London) and Sergio Lo Iacono (University of Essex).
-
-Program Committee:
-
-- Amalia Alvarez Benjumea (Spanish National Research Council)
-  
-- Aron Szekely (Collegio Carlo Alberto)
-
-- Blaine Robbins (NYU Abu Dhabi)
-
-- Giulia Andrighetto (National Research Council of Italy)
-
-- Hana Shepherd (Rutgers University)
-
-- Nan Zhang (University of Mannheim)
-
-- Rense Corten (Utrecht University)
-
-- Stephen Benard (Indiana University Bloomington)
-
-- Trenton D. Mize (Purdue University)
-
-- Ulf Liebe (University of Warwick)
-
-Keynote Speaker:
-
-- Bianca Manago (Vanderbilt University)
-
-You can see the previous editions [here](https://experimentalsociology.github.io/){:target="_blank"}.
-
-
-
+[Meet the network](https://experimentalsociology.github.io/network/index.html) · [Join the SSA](https://experimentalsociology.github.io/join/index.html)

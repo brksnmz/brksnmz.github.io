@@ -1,0 +1,33 @@
+{% assign article = include.paper %}
+{% assign doi = 'https://doi.org/' | append: article.doi %}
+{% assign paper_url = article.url | default: doi %}
+<article class="paper" id="{{ article.id }}" aria-labelledby="title-{{ article.id }}">
+  <div class="citation">
+    <h4 id="title-{{ article.id }}"><a href="{{ paper_url }}" target="_blank" rel="noopener">{{ article.title | escape }}</a></h4>
+    {% capture highlighted %}<strong>{{ site.title }}</strong>{% endcapture %}
+    <p class="authors">{{ article.authors | escape | replace: site.title, highlighted }}</p>
+    <p class="journal"><em>{{ article.journal | escape }}</em> {{ article.issue | default: article.year | escape }}</p>
+    {% if article.note %}<p class="note">{{ article.note | escape }}</p>{% endif %}
+  </div>
+  <a class="cover{% if article.cover.wordmark %} wordmark{% endif %}" href="{{ paper_url }}" target="_blank" rel="noopener" aria-label="Read the paper in {{ article.journal | escape }}">
+    {% if article.cover %}
+      <img src="{{ '/assets/images/journals/' | append: article.cover.file | relative_url }}"
+           width="{{ article.cover.width }}" height="{{ article.cover.height }}"
+           {% unless include.expanded %}loading="lazy"{% endunless %} alt="">
+    {% else %}
+      <span>{{ article.journal | escape }}</span>
+    {% endif %}
+  </a>
+  <div class="actions" role="group" aria-label="Article details and resources">
+    {% if article.abstract %}
+      <button type="button" aria-controls="abstract-{{ article.id }}" aria-expanded="{{ include.expanded }}" hidden>Abstract</button>
+    {% endif %}
+    <a href="{{ doi }}" target="_blank" rel="noopener">DOI <span aria-hidden="true">↗</span></a>
+    {% for link in article.links %}
+      <a href="{{ link[1] | relative_url | escape }}" target="_blank" rel="noopener">{{ link[0] | escape }}</a>
+    {% endfor %}
+  </div>
+  {% if article.abstract %}
+    <p class="abstract" id="abstract-{{ article.id }}">{{ article.abstract | escape }}</p>
+  {% endif %}
+</article>

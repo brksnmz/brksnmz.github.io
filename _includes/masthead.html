@@ -1,0 +1,16 @@
+<header id="bs-ink-hills">
+  <div class="identity">
+    <img class="portrait" src="{{ '/assets/images/portrait.png' | relative_url }}" width="136" height="136" alt="Pixel portrait of {{ site.title }}">
+    {% if page.url == '/' %}
+      <h1 class="name">{{ site.title }}</h1>
+    {% else %}
+      <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    {% endif %}
+    <p class="position">{{ site.position }}<br>{{ site.affiliation }}</p>
+    {% include contactlist.html %}
+  </div>
+  <div class="landscape">
+    <canvas id="bp-terrain" role="img" aria-label="Seven layers of ink dots form a landscape of shifting bell curves."></canvas>
+  </div>
+</header>
+<script defer src="{{ '/assets/js/landscape.js' | relative_url }}"></script>

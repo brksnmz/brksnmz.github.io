@@ -1,0 +1,10 @@
+<section class="year" aria-labelledby="year-{{ include.year.name }}">
+  <h3 id="year-{{ include.year.name }}">{{ include.year.name }}</h3>
+  <div>
+    {% for paper in include.year.items %}
+      {% assign expanded = false %}
+      {% if include.latest and forloop.first %}{% assign expanded = true %}{% endif %}
+      {% include publication.html paper=paper expanded=expanded %}
+    {% endfor %}
+  </div>
+</section>

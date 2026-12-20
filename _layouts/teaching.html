@@ -1,0 +1,56 @@
+---
+layout: default
+---
+<div class="section-heading">
+  <h1>{{ page.title | escape }}</h1>
+  <a href="#previous-teaching-experiences">Past teaching <span aria-hidden="true">↓</span></a>
+</div>
+
+<section id="current-teaching" aria-labelledby="current-title">
+  <h2 class="visually-hidden" id="current-title">Current teaching</h2>
+  {% for course in page.current %}
+    <article class="course" id="{{ course.id }}" aria-labelledby="title-{{ course.code }}">
+      <p class="course-meta"><span>{{ course.code }}</span> {{ course.level }}</p>
+      <h3 id="title-{{ course.code }}">{{ course.title | escape }}</h3>
+      <p class="course-place"><strong>{{ course.institution | escape }} · {{ course.years }}</strong>{% if course.programme %}<br>{{ course.programme | escape }}{% endif %}</p>
+      <div class="course-links">
+        {% for resource in course.resources %}
+          <a href="{{ resource.url | escape }}" target="_blank" rel="noopener">{{ resource.label | escape }} <span aria-hidden="true">↗</span></a>
+        {% endfor %}
+      </div>
+      <img class="course-art" src="{{ '/assets/images/teaching/' | append: course.illustration | append: '.svg' | relative_url }}" width="200" height="144" alt="">
+    </article>
+  {% endfor %}
+</section>
+
+<section class="past-teaching" id="previous-teaching-experiences" aria-labelledby="past-title">
+  <div class="section-heading">
+    <h2 id="past-title">Past teaching</h2>
+    <label class="course-filter" hidden>
+      <span class="visually-hidden">Filter past courses by level or type</span>
+      <select aria-controls="past-courses">
+        <option value="">All courses</option>
+      </select>
+    </label>
+    <span class="visually-hidden" role="status"></span>
+  </div>
+  <div id="past-courses">
+    {% for group in page.previous %}
+      <section class="teaching-period" id="{{ group.id }}" aria-labelledby="school-{{ forloop.index }}">
+        <p class="period-years">{{ group.years }}</p>
+        <div>
+          <h3 id="school-{{ forloop.index }}">{{ group.institution | escape }}</h3>
+          <ul>
+            {% for course in group.courses %}
+              <li>
+                <span>{{ course.title | escape }}</span>
+                <span class="course-level">{{ course.level }}</span>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </section>
+    {% endfor %}
+  </div>
+</section>
+<script defer src="{{ '/assets/js/teaching.js' | relative_url }}"></script>

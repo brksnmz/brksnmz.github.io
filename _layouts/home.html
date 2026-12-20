@@ -1,19 +1,4 @@
 ---
 layout: default
 ---
-
-{% assign plang = page.lang | default: site.langs[0] | default: "en" %}
-{% if site.pitch == null %}
-  {% assign div_class = "home" %}
-{% else %}
-  {% assign div_class = "home pitch" %}
-{% endif %}
-
-<div class="{{ div_class }}">
-  {% unless site.pitch %}
-  <p>{% include _i18n/i18n.html value=site.description %}</p>
-  {% endunless %}
-
-  {{ content }}
-
-</div>
+{{ content }}

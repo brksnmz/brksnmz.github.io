@@ -1,0 +1,252 @@
+[
+  {
+    "id": "pnas",
+    "year": 2026,
+    "title": "Cousin-marriage associations with intimate-partner violence are not generalizable and do not identify kin protection",
+    "authors": "Burak Sonmez",
+    "journal": "PNAS",
+    "issue": "123 (50), e2633129123, 2026 · Letter",
+    "doi": "10.1073/pnas.2633129123",
+    "links": [
+      [
+        "PDF",
+        "https://www.pnas.org/doi/pdf/10.1073/pnas.2633129123"
+      ],
+      [
+        "Data access",
+        "https://dhsprogram.com/data/available-datasets.cfm"
+      ],
+      [
+        "Code",
+        "https://github.com/brksnmz/cousin-marriage_IPV"
+      ]
+    ],
+    "abstract": "First-cousin marriage has been argued to protect women from intimate-partner violence (IPV) by mobilizing shared kin to sanction abusive husbands. I reinvestigated this interpretation by extending Campbell’s cross-national analysis to India, examining between-survey heterogeneity, testing sensitivity to alternative weighting schemes, and evaluating implications for women’s autonomy. Including India halves the pooled association between first-cousin marriage and physical IPV with no clear evidence of protection even in settings where cousin marriage is customary. The pooled associations with IPV and husband control are sensitive to weighting choices, concentrated in particular countries, and poorly generalizable across settings. Moreover, lower reported violence does not distinguish kin protection from kin-enforced conformity. Women in first-cousin marriages exhibit less decision-making autonomy, lower employment, greater acceptance of wife-beating, and less formal help-seeking following abuse. These findings challenge the interpretation of lower reported IPV as evidence of kin protection and are consistent with an alternative in which dense kin networks constrain women’s autonomy. Lower reported violence, therefore, need not imply greater protection.",
+    "cover": {
+      "file": "pnas.jpg",
+      "width": 900,
+      "height": 900
+    }
+  },
+  {
+    "id": "migration",
+    "year": 2026,
+    "title": "Perceived threat drives support for coercive border enforcement against unauthorized crossings",
+    "authors": "Burak Sonmez, Victoria Donnaloja and Sergio Lo Iacono",
+    "journal": "Migration Studies",
+    "issue": "14 (3), 2026",
+    "doi": "10.1093/migration/mnag039",
+    "links": [
+      [
+        "PDF",
+        "https://academic.oup.com/migration/article-pdf/14/3/mnag039/70354157/mnag039.pdf"
+      ],
+      [
+        "Data & code",
+        "https://osf.io/3jqa9/"
+      ],
+      [
+        "Pre-registration",
+        "https://osf.io/78fz6"
+      ]
+    ],
+    "abstract": "The securitization of the borders has intensified through harsh enforcement and deterrence strategies, yet little is known about what factors drive public approval of such measures. Using a large-scale survey experiment, we examine the extent to which the US public condones Border Patrol’s violent response to unauthorized border crossings. We find that the approval of violence is driven by perceived threats: respondents are more likely to support state violence when migrants attempt to cross borders in large groups, lack children in groups, or carry weapons. Contrary to expectations, race, criminal record, and migration motives do not affect preferences. Additionally, we find evidence of false polarization. Democrats strongly overestimate Republicans’ support for border violence, while Republicans slightly underestimate Democrats’ support. Our results suggest that public support for the use of violence to deter unauthorized border crossings is shaped less by group characteristics of migrants, but more by contextual factors that heighten perceived threat.",
+    "cover": {
+      "file": "migration.webp",
+      "width": 226,
+      "height": 334
+    }
+  },
+  {
+    "id": "nature",
+    "year": 2026,
+    "title": "Investigating the analytical robustness of the social and behavioural sciences",
+    "authors": "Balazs Aczel, Barnabas Szaszi and collaborators, including Burak Sonmez",
+    "journal": "Nature",
+    "issue": "652, 135–142, 2026",
+    "doi": "10.1038/s41586-025-09844-9",
+    "links": [
+      [
+        "PDF",
+        "https://scholarlypublications.universiteitleiden.nl/download/1887/4302444/1?col=81522199300002711"
+      ],
+      [
+        "Data & code",
+        "https://github.com/marton-balazs-kovacs/multi100"
+      ],
+      [
+        "Pre-registration",
+        "https://osf.io/q5h2c/files/fhsw7"
+      ]
+    ],
+    "abstract": "The same dataset can be analysed in different justifiable ways to answer the same research question, potentially challenging the robustness of empirical science¹–³. In this crowd initiative, we investigated the degree to which research findings in the social and behavioural sciences are contingent on analysts’ choices. We examined a stratified random sample of 100 studies published between 2009 and 2018, in which, for one claim per study, at least five reanalysts independently reanalysed the original data. The statistical appropriateness of the reanalyses was assessed in peer evaluations, and the robustness indicators were inspected along a range of research characteristics and study designs. We found that 34% of the independent reanalyses yielded the same result (within a tolerance region of ±0.05 Cohen’s d) as the original report; with a four times broader tolerance region, this indicator increased to 57%. Of the reanalyses conducted, 74% reached the same conclusion as the original investigation, 24% yielded no effects or inconclusive results and 2% reported the opposite effect. This exploratory study indicates that the common single-path analyses in social and behavioural research should not be simply assumed to be robust to alternative analyses⁴. Therefore, we recommend the development and use of practices to explore and communicate this neglected source of uncertainty.",
+    "cover": {
+      "file": "nature.webp",
+      "width": 226,
+      "height": 300
+    },
+    "url": "https://www.nature.com/articles/s41586-025-09844-9"
+  },
+  {
+    "id": "sci",
+    "year": 2024,
+    "title": "The effect of trusting contexts in social dilemmas with collective and individual solutions",
+    "authors": "Sergio Lo Iacono, Burak Sonmez and Malcolm Fairbrother",
+    "journal": "Scientific Reports",
+    "issue": "14, 26048, 2024",
+    "doi": "10.1038/s41598-024-77190-3",
+    "links": [
+      [
+        "PDF",
+        "https://www.nature.com/articles/s41598-024-77190-3.pdf"
+      ],
+      [
+        "Data & code",
+        "https://osf.io/qud6k/?view_only=de060718e56b4eccac095359c0ace1c0"
+      ],
+      [
+        "Pre-registration",
+        "https://osf.io/qud6k/files/osfstorage/62016b3cbbff5706f4baa05c"
+      ]
+    ],
+    "abstract": "Trust encourages members of communities to cooperate and provide public goods. However, the literature has yet to fully investigate how high and low trusting communities deal with collective action dilemmas with multiple solutions. The latter may raise the risk of coordination failure. Using a preregistered interactive experiment (N participants/groups = 371/70), we investigated people’s decisions when they have three possible choices in confronting a collective action dilemma: investing in an individual solution, investing in a collective solution, and free-riding. We manipulated the incentives for trusting and trustworthy interactions among community members, and, consistent with our expectations, we found that people in high-trust contexts invest more in collective solutions, compared to people in low-trust contexts. In the latter case, participants opted more for individual solutions, using resources less efficiently. However, we found no difference in the prevalence of free-riding in high- compared to low-trust contexts.",
+    "cover": {
+      "file": "sci.webp",
+      "width": 226,
+      "height": 300
+    },
+    "url": "https://www.nature.com/articles/s41598-024-77190-3"
+  },
+  {
+    "id": "jpr",
+    "year": 2024,
+    "title": "Human rights violations and public support for sanctions",
+    "authors": "Barış Arı and Burak Sonmez",
+    "journal": "Journal of Peace Research",
+    "issue": "Online 2024 · 62 (1), 68–84, 2025",
+    "doi": "10.1177/00223433231201450",
+    "links": [
+      [
+        "PDF",
+        "https://discovery.ucl.ac.uk/id/eprint/10187179/1/ari-sonmez-2024-human-rights-violations-and-public-support-for-sanctions.pdf"
+      ],
+      [
+        "Data & code",
+        "https://cdn.cloud.prio.org/files/5ffe74f0-c010-4ae4-ad97-1e06c250809a/ArSonmez_ReplicationFiles.zip"
+      ],
+      [
+        "Pre-registration",
+        "https://osf.io/hfusz/"
+      ]
+    ],
+    "abstract": "Public pressure to take punitive action against human rights violators is often a driving force behind international sanctions. However, we know little about the way in which public support is shaped by varying types of abuse, the costs and effectiveness of sanctions and the differential harm they inflict upon the target population and leadership. Our study specifically addresses this gap by unpicking contextual factors that jointly sway the perception of morality and the cost-benefit calculus. We propose that there is no simple trade-off between instrumental and moral concerns. The context within which violations take place and the interactions between moral and instrumental dimensions shape preference formation. Findings from our paired conjoint experiment suggest that whether respondents support imposing sanctions depends on the category of human rights abuse and its perceived salience. Individuals also prefer sheltering the target population while punishing the leadership, but collective punishment becomes less unacceptable if the majority of the target population support the human rights infringements. The desire to do something against the perpetrators amplifies the appeal of punishing the leadership but assuages the moral concerns of harming the population.",
+    "cover": {
+      "file": "jpr.webp",
+      "width": 226,
+      "height": 304
+    },
+    "note": "Equal co-authorship"
+  },
+  {
+    "id": "plos",
+    "year": 2023,
+    "title": "Public perception of scientists: Experimental evidence on the role of sociodemographic, partisan, and professional characteristics",
+    "authors": "Burak Sonmez, Kirils Makarovs and Nick Allum",
+    "journal": "PLOS ONE",
+    "issue": "18 (7), 2023",
+    "doi": "10.1371/journal.pone.0287572",
+    "links": [
+      [
+        "PDF",
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0287572&type=printable"
+      ],
+      [
+        "Data & code",
+        "https://osf.io/y572w/"
+      ],
+      [
+        "Pre-registration",
+        "https://osf.io/fe2s9"
+      ]
+    ],
+    "abstract": "Previous research shows that public trust in scientists is often bound up with the messages that they convey and the context in which they communicate. However, in the current study, we examine how the public perceives scientists based on the characteristics of scientists themselves, irrespective of their scientific message and its context. Using a quota sample of U.S. adults, we investigate how scientists’ sociodemographic; partisan; and professional characteristics affect preferences and trust towards them as a scientific adviser to local government. We find that scientists’ party identification and professional characteristics appear to be prominent to understand public preferences towards them.",
+    "cover": {
+      "file": "plos.webp",
+      "width": 226,
+      "height": 109,
+      "wordmark": true
+    },
+    "note": "Burak Sonmez and Kirils Makarovs contributed equally"
+  },
+  {
+    "id": "spq",
+    "year": 2023,
+    "title": "Trust and Strength of Family Ties: New Experimental Evidence",
+    "authors": "John Ermisch, Diego Gambetta, Sergio Lo Iacono and Burak Sonmez",
+    "journal": "Social Psychology Quarterly",
+    "issue": "86 (2), 2023",
+    "doi": "10.1177/01902725231162074",
+    "links": [
+      [
+        "PDF",
+        "https://discovery.ucl.ac.uk/id/eprint/10167815/1/01902725231162074.pdf"
+      ],
+      [
+        "Full text",
+        "https://journals.sagepub.com/doi/epub/10.1177/01902725231162074"
+      ]
+    ],
+    "abstract": "We provide a conceptual replication of an experimental study that uncovered a robust correlation between the strength of individuals’ family ties and their distrust of strangers, striving to establish whether the link is causal. Using a different subjects pool and an online setting, we repeat the binary trust-game experiment from Ermisch and Gambetta and enrich it by manipulating the payoffs to create a low-trust and high-trust environment. The key finding is corroborated, but as expected, only in the high-trust environment. The two environments further allow us to impose a diff-and-diff design on the data, which rules out selection of low-trusting individuals into strong-tied families and gives us indirect evidence of causation, namely, that having strong family ties stunts the development of trust in strangers. Our findings support the emancipatory theory of trust proposed by Toshio Yamagishi and could be interpreted as uncovering the micro foundations of classic ethnographic studies, such as that by Edward Banfield, which described how subcultures fostering tight bonds within families or small groups make cooperation harder to be achieved.",
+    "cover": {
+      "file": "spq.webp",
+      "width": 226,
+      "height": 327
+    }
+  },
+  {
+    "id": "soc",
+    "year": 2022,
+    "title": "Other-Regarding Behaviors and Attitudes toward Asylum Seekers",
+    "authors": "Burak Sonmez and Sergio Lo Iacono",
+    "journal": "Socius",
+    "issue": "8, 2022",
+    "doi": "10.1177/23780231211073392",
+    "links": [
+      [
+        "PDF",
+        "/assets/socius.pdf"
+      ],
+      [
+        "Data & code",
+        "https://osf.io/mecpj/?view_only=4c1d81746fd545a7a62462fbeeee2194"
+      ]
+    ],
+    "abstract": "Previous studies predominantly examined self-reported attitudes toward economic migrants and refugees along with different types of public concerns. Few of these studies used behavioral measures to analyze how asylum seeker inflows may sway public preferences toward them. However, the literature remains largely silent on the issue as to how correcting misperceptions of asylum seeker inflows may improve a host population’s support for them. The authors’ research addresses this gap, using a lab experiment to examine how providing factual information on asylum seeker inflows changes other-regarding behaviors and attitudes of a host population toward asylum seekers, depending on people’s political leanings. Specifically, the authors examine whether factual information provided by a nonpartisan source may ease or backfire giving behaviors and unwelcoming attitudes toward asylum seekers through the moderation of partisanship. The findings suggest that providing accurate information about the number of asylum seekers counteracts low-level giving behaviors and unwelcoming attitudes of right-wing-leaning citizens.",
+    "cover": {
+      "file": "soc.webp",
+      "width": 226,
+      "height": 293
+    }
+  },
+  {
+    "id": "esr",
+    "year": 2021,
+    "title": "The Effect of Trusting and Trustworthy Environments on the Provision of Public Goods",
+    "authors": "Sergio Lo Iacono and Burak Sonmez",
+    "journal": "European Sociological Review",
+    "issue": "37 (1), 2021",
+    "doi": "10.1093/esr/jcaa040",
+    "links": [
+      [
+        "PDF",
+        "/assets/esr.pdf"
+      ]
+    ],
+    "abstract": "Trusting and trustworthy environments are argued to promote collective action, as people learn to rely on their fellow citizens and believe that only few individuals will free ride. To test the causal validity of this mechanism, we propose an experimental design that allows us to create different trusting and trustworthy conditions simply by (i) manipulating the incentive structure of an iterated binary trust game and (ii) allowing information to flow among participants. Findings indicate that, given a similar distribution of resources among subjects, trusting and trustworthy environments strongly foster the provision of public goods. This outcome is largely driven by a learning effect: subjects transfer what they assimilate during a sequence of dyadic exchanges to their decision to act for the collectivity. In particular, results showed that what we learn from the community has a relevant effect on our ability to overcome the free-rider problem: we are more likely to act for the collectivity when we learn from the community to be trustful or reliable in our one-to-one interactions. The same applies in the opposite direction: we are more prone to free ride when we learn from the environment to be distrustful or unreliable in our dyadic exchanges.",
+    "cover": {
+      "file": "esr.webp",
+      "width": 226,
+      "height": 293
+    }
+  }
+]
