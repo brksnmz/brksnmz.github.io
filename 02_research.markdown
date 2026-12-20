@@ -4,7 +4,12 @@ title: Research
 menu: main
 permalink: /research/
 ---
-### Journal publications
+### Publications
+
+- "Cousin-marriage associations with intimate-partner violence are not generalizable and do not identify kin protection." *PNAS*, 2026
+
+ [doi](https://doi.org/10.1073/pnas.2633129123){: .button}{:target="_blank"} [data & code](https://github.com/brksnmz/cousin-marriage_IPV){: .button}{:target="_blank"}
+
 
 - "Perceived Threat Drives Support for Coercive Border Enforcement against Unauthorized Crossings" *Migration Studies*, 2026, with Victoria Donnaloja and Sergio Lo Iacono.
 
@@ -60,6 +65,10 @@ permalink: /research/
 
 ### Reports
 
+- "Evaluating teacher recruitment strategies", with Jerrim, J., Sims, S., Allen, R., Menzies, L., Ford, I., and Wespieser, K. (2025).
+
+  [pdf](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/evaluating_teacher_recruitment_strategies_-_evaluation_report_v.1.1.0.pdf?v=1761899995){: .button}{:target="_blank"}
+  
 - "Integrated cross-national dataset on migration policies and recognition of foreign educational credentials. Growth, Equal Opportunities, Migration and Markets (GEMM)." with Soysal, Y., Alizade, J. and Koopmans, R. (2018). 
 
   [pdf](https://gemm2020.eu/?resources=report-integrated-cross-national-dataset-on-migration-policies-and-recognition-of-foreign-educational-credentials){: .button}{:target="_blank"}
