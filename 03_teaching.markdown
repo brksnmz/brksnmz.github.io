@@ -9,11 +9,13 @@ permalink: /teaching/
 
 ### University College London (2023-Present)
 
-- Computational Social Science (undergraduate). [Course page](https://brksnmz.github.io/SOCS0100/){: .button}{:target="_blank"} 
+- Computational Social Science (undergraduate). [Course page](https://brksnmz.github.io/SOCS0100/){: .button}{:target="_blank"}
+
+- Economic Sociology (undergraduate)
 
 ### Pompeu Fabra University (RECSM Winter & Summer Methods School) (2020-Present) 
 
-- Quantitative Methods in Social Research (postgraduate). [Course page](https://brksnmz.github.io/recsm/){: .button}{:target="_blank"} 
+- Foundations of Social Data Science: Data Analysis, Statistical Modelling and Prediction (postgraduate). [Course page](https://brksnmz.github.io/recsm/){: .button}{:target="_blank"} 
 
 ## Previous teaching experiences
 
