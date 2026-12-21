@@ -169,7 +169,8 @@ a:hover, button:hover { color: var(--signal); }
   gap: 0 clamp(16px, 2.25vw, 25px);
   font-size: clamp(13px, 1.5vw, 15px);
   font-weight: 500;
-  a { display: inline-flex; align-items: center; min-height: 32px; }
+  a { display: inline-flex; align-items: center; gap: .38em; min-height: 32px; }
+  svg { width: 1.06em; height: 1.06em; flex: none; }
 }
 .landscape {
   margin: clamp(-98px, -9.2vw, -32px) calc(-1 * var(--gutter)) 0;
