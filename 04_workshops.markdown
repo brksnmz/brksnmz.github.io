@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Workshops
+title: Initiatives
 menu: main
 permalink: /workshops/
 ---
